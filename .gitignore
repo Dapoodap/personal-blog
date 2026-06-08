@@ -1,0 +1,11 @@
+node_modules
+# Keep environment variables out of version control
+.env
+.env.* # Ignore other environment files
+
+/dist # Compiled output
+/coverage # Test coverage reports
+*.log # Log files
+*.tsbuildinfo # TypeScript build info files
+
+/generated/prisma
